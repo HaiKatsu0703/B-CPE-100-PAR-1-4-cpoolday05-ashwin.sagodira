@@ -19,7 +19,7 @@ int  my_compute_factorial_it(int nb);
         return(1)
             }
     while (i <= nb) {
-        a = (i*a);
+        a = (a * nb);
         i ++;
     }
     return(a);
