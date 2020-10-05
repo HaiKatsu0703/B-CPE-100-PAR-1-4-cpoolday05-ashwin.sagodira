@@ -8,25 +8,25 @@
 
 int my_compute_factorial_rec(int nb)
 {
-    int a = 1;
+    int p;
     int z;
     
     if ((nb == 0) || (nb == 1))
                     {
                         return 1;
                     }
-    if ((nb < 0) || (nb <= 13))
+    if ((nb < 0) || (nb >= 13))
     {
         return 0;
     }
-    z = launch(nb, a);
+    z = launch(nb, 1);
     return(z);
 }
 
 int launch(int nb, int a)
 {
     while (nb > 1) {
-        a = (a*nb);
+        a = (a) * (nb);
         nb = nb - 1;
         launch(nb, a);
     }
