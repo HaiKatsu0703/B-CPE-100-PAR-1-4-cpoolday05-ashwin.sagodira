@@ -6,21 +6,20 @@
 */
 #include <stdio.h>
 
-int  my_compute_factorial_rec(int nb)
+int my_compute_factorial_rec(int nb)
 {
     int a = 1;
-    int z = 0;
+    int z;
     
-    if (nb == 0); {
-        return(1);
-        }
-    if (nb == 1); {
-        return(1);
-            }
-    if (nb < 0); {
-        return(0);
+    if ((nb == 0) || (nb == 1))
+                    {
+                        return 1;
+                    }
+    if (nb < 0)
+    {
+        return 0;
     }
-    z = launch(nb, 1);
+    z = launch(nb, a);
     return(z);
 }
 
@@ -32,4 +31,11 @@ int launch(int nb, int a)
         launch(nb, a);
     }
     return(a);
+}
+int main(void)
+{
+    int y;
+    y = my_compute_factorial_rec(5);
+    printf("%d\n", y);
+    return 0;
 }
