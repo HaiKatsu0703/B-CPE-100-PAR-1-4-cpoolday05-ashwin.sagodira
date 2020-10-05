@@ -32,6 +32,7 @@ int launch(int nb, int a)
     }
     return(a);
 }
+:/*
 int main(void)
 {
     int y;
@@ -39,3 +40,4 @@ int main(void)
     printf("%d\n", y);
     return 0;
 }
+*/
