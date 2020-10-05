@@ -15,7 +15,7 @@ int my_compute_factorial_rec(int nb)
                     {
                         return 1;
                     }
-    if (nb < 0)
+    if ((nb < 0) || (nb <= 13))
     {
         return 0;
     }
