@@ -32,12 +32,12 @@ int launch(int nb, int a)
     }
     return(a);
 }
-:/*
-int main(void)
-{
-    int y;
-    y = my_compute_factorial_rec(5);
-    printf("%d\n", y);
+/*
+  int main(void)
+  {
+  int y;
+  y = my_compute_factorial_rec(5);
+  printf("%d\n", y);
     return 0;
-}
+    }
 */
